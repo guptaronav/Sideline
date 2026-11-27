@@ -217,3 +217,7 @@ Design system PDF: `docs/brand/sideline-design-system.pdf`.
 The app never says "cleared", "safe to play" or "no concussion". It reports measurements, says
 "remove from play", and records a provider's decision. Return to play stays with a qualified
 healthcare provider.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Sideline is a prototype and not a medical device. Athlete names, photos and results in the demo are fictional or used with permission.
